@@ -1,0 +1,10 @@
+{
+  "description": "A car rental platform for customers to find and book vehicles, estimate rental prices and demand, and for administrators to manage reservations, payments, and fleet operations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
